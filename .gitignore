@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+.vs/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+.nuget/
